@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SvnBatchTool.Core", "SvnBatchTool.Core\SvnBatchTool.Core.csproj", "{7A972B0D-45C5-4DBC-A90E-9DC6AFFD1256}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SvnBatchTool.UI", "SvnBatchTool.UI\SvnBatchTool.UI.csproj", "{5C4DD98C-612F-4FE2-894E-81ED26AB39B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A972B0D-45C5-4DBC-A90E-9DC6AFFD1256}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A972B0D-45C5-4DBC-A90E-9DC6AFFD1256}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A972B0D-45C5-4DBC-A90E-9DC6AFFD1256}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A972B0D-45C5-4DBC-A90E-9DC6AFFD1256}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C4DD98C-612F-4FE2-894E-81ED26AB39B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C4DD98C-612F-4FE2-894E-81ED26AB39B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C4DD98C-612F-4FE2-894E-81ED26AB39B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C4DD98C-612F-4FE2-894E-81ED26AB39B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
